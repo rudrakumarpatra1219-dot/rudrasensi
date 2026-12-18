@@ -1,0 +1,10 @@
+RXDRA DEPLOY CHECKLIST
+[ ] Guardian has set up the Razorpay merchant account/KYC.
+[ ] Upload this folder's contents to a private GitHub repository.
+[ ] Import repository into Netlify (Functions + Blobs need build deployment).
+[ ] Add RAZORPAY_KEY_ID (TEST), RAZORPAY_KEY_SECRET (TEST), ACCESS_TOKEN_SECRET, TRIAL_CODES.
+[ ] Deploy and test with Razorpay TEST mode only.
+[ ] Confirm premium unlock happens only after captured ₹199 payment.
+[ ] Confirm fake UTR cannot unlock anything (UTR form removed).
+[ ] Confirm one-use trial phrase rejects second claim.
+[ ] Only then switch to LIVE keys with guardian supervision.
